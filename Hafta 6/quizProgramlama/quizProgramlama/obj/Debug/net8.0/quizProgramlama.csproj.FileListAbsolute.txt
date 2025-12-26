@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\bin\Debug\net8.0\quizProgramlama.exe
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\bin\Debug\net8.0\quizProgramlama.deps.json
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\bin\Debug\net8.0\quizProgramlama.runtimeconfig.json
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\bin\Debug\net8.0\quizProgramlama.dll
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\bin\Debug\net8.0\quizProgramlama.pdb
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.AssemblyInfo.cs
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.dll
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\refint\quizProgramlama.dll
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.pdb
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\quizProgramlama.genruntimeconfig.cache
+C:\Users\lokma\source\repos\quizProgramlama\quizProgramlama\obj\Debug\net8.0\ref\quizProgramlama.dll

@@ -1,0 +1,5 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz5\yz5\bin\Debug\yz5.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz5\yz5\bin\Debug\yz5.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz5\yz5\bin\Debug\yz5.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz5\yz5\obj\Debug\yz5.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz5\yz5\obj\Debug\yz5.pdb

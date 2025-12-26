@@ -1,0 +1,17 @@
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\bin\Debug\net8.0-windows\FormUygulamaOrtalama.exe
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\bin\Debug\net8.0-windows\FormUygulamaOrtalama.deps.json
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\bin\Debug\net8.0-windows\FormUygulamaOrtalama.runtimeconfig.json
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\bin\Debug\net8.0-windows\FormUygulamaOrtalama.dll
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\bin\Debug\net8.0-windows\FormUygulamaOrtalama.pdb
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.Form1.resources
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.csproj.GenerateResource.cache
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.AssemblyInfo.cs
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.dll
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\refint\FormUygulamaOrtalama.dll
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.pdb
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.genruntimeconfig.cache
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\ref\FormUygulamaOrtalama.dll
+C:\Users\lokma\source\repos\FormUygulamaOrtalama\FormUygulamaOrtalama\obj\Debug\net8.0-windows\FormUygulamaOrtalama.Properties.Resources.resources

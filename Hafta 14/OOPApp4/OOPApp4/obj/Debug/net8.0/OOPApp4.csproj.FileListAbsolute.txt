@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.exe
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.deps.json
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.runtimeconfig.json
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.dll
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.pdb
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.AssemblyInfo.cs
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.dll
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\refint\OOPApp4.dll
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.pdb
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.genruntimeconfig.cache
+C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\ref\OOPApp4.dll

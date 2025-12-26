@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\diziApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA1AC6A-581A-4730-BBFF-F2432C4332F9}|diziApp2\\diziApp2.csproj|c:\\users\\lokma\\source\\repos\\diziapp2\\diziapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA1AC6A-581A-4730-BBFF-F2432C4332F9}|diziApp2\\diziApp2.csproj|solutionrelative:diziapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\diziApp2\\diziApp2\\Program.cs",
+              "RelativeDocumentMoniker": "diziApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\lokma\\source\\repos\\diziApp2\\diziApp2\\Program.cs",
+              "RelativeToolTip": "diziApp2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:44:23.33Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

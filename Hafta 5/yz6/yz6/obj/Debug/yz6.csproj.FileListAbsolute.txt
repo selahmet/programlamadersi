@@ -1,0 +1,5 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz6\yz6\bin\Debug\yz6.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz6\yz6\bin\Debug\yz6.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz6\yz6\bin\Debug\yz6.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz6\yz6\obj\Debug\yz6.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz6\yz6\obj\Debug\yz6.pdb

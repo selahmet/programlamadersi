@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\diziApp2\diziApp2\bin\Debug\net8.0\diziApp2.exe
+C:\Users\lokma\source\repos\diziApp2\diziApp2\bin\Debug\net8.0\diziApp2.deps.json
+C:\Users\lokma\source\repos\diziApp2\diziApp2\bin\Debug\net8.0\diziApp2.runtimeconfig.json
+C:\Users\lokma\source\repos\diziApp2\diziApp2\bin\Debug\net8.0\diziApp2.dll
+C:\Users\lokma\source\repos\diziApp2\diziApp2\bin\Debug\net8.0\diziApp2.pdb
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.AssemblyInfo.cs
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.dll
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\refint\diziApp2.dll
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.pdb
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\diziApp2.genruntimeconfig.cache
+C:\Users\lokma\source\repos\diziApp2\diziApp2\obj\Debug\net8.0\ref\diziApp2.dll

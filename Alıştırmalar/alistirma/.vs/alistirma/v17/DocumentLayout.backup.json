@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmetsel\\source\\repos\\alistirma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3463BE-32C4-426F-B9FD-4CD0DB0F51FB}|alistirma\\alistirma.csproj|c:\\users\\ahmetsel\\source\\repos\\alistirma\\alistirma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F3463BE-32C4-426F-B9FD-4CD0DB0F51FB}|alistirma\\alistirma.csproj|solutionrelative:alistirma\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmetsel\\source\\repos\\alistirma\\alistirma\\Program.cs",
+              "RelativeDocumentMoniker": "alistirma\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmetsel\\source\\repos\\alistirma\\alistirma\\Program.cs",
+              "RelativeToolTip": "alistirma\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwB4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:31:55.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

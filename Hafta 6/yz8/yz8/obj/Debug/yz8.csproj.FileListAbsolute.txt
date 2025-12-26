@@ -1,0 +1,13 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\obj\Debug\yz8.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\obj\Debug\yz8.pdb
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\bin\Debug\yz8.exe.config
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\bin\Debug\yz8.exe
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\bin\Debug\yz8.pdb
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\obj\Debug\yz8.csproj.AssemblyReference.cache
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\obj\Debug\yz8.exe.config
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\obj\Debug\yz8.csproj.CoreCompileInputs.cache
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\obj\Debug\yz8.exe
+C:\Users\lokma\Downloads\yz8-20251024T110709Z-1-001\yz8\yz8\obj\Debug\yz8.pdb

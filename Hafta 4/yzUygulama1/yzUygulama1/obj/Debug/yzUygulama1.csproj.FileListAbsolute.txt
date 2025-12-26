@@ -1,0 +1,6 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\bin\Debug\yzUygulama1.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\bin\Debug\yzUygulama1.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\bin\Debug\yzUygulama1.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\obj\Debug\yzUygulama1.csprojResolveAssemblyReference.cache
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\obj\Debug\yzUygulama1.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama1\yzUygulama1\obj\Debug\yzUygulama1.pdb

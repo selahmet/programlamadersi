@@ -1,0 +1,5 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\bin\Debug\yz8.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\obj\Debug\yz8.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz8\yz8\obj\Debug\yz8.pdb

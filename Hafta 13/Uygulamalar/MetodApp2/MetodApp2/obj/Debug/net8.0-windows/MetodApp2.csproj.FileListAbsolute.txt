@@ -1,0 +1,16 @@
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\bin\Debug\net8.0-windows\MetodApp2.exe
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\bin\Debug\net8.0-windows\MetodApp2.deps.json
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\bin\Debug\net8.0-windows\MetodApp2.runtimeconfig.json
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\bin\Debug\net8.0-windows\MetodApp2.dll
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\bin\Debug\net8.0-windows\MetodApp2.pdb
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.Form1.resources
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.csproj.GenerateResource.cache
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.AssemblyInfo.cs
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.dll
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\refint\MetodApp2.dll
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.pdb
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\MetodApp2.genruntimeconfig.cache
+C:\Users\lokma\source\repos\MetodApp2\MetodApp2\obj\Debug\net8.0-windows\ref\MetodApp2.dll

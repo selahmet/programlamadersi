@@ -1,0 +1,14 @@
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\bin\Debug\net8.0\alistirma-9.exe
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\bin\Debug\net8.0\alistirma-9.deps.json
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\bin\Debug\net8.0\alistirma-9.runtimeconfig.json
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\bin\Debug\net8.0\alistirma-9.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\bin\Debug\net8.0\alistirma-9.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.GeneratedMSBuildEditorConfig.editorconfig
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.AssemblyInfoInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.AssemblyInfo.cs
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.csproj.CoreCompileInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\refint\alistirma-9.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\alistirma-9.genruntimeconfig.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alistirma-9\obj\Debug\net8.0\ref\alistirma-9.dll

@@ -1,0 +1,17 @@
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\bin\Debug\net8.0-windows\UygulamaForm1.exe
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\bin\Debug\net8.0-windows\UygulamaForm1.deps.json
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\bin\Debug\net8.0-windows\UygulamaForm1.runtimeconfig.json
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\bin\Debug\net8.0-windows\UygulamaForm1.dll
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\bin\Debug\net8.0-windows\UygulamaForm1.pdb
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.Form1.resources
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.Login.resources
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.csproj.GenerateResource.cache
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.AssemblyInfo.cs
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.dll
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\refint\UygulamaForm1.dll
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.pdb
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\UygulamaForm1.genruntimeconfig.cache
+C:\Users\lokma\source\repos\UygulamaForm1\UygulamaForm1\obj\Debug\net8.0-windows\ref\UygulamaForm1.dll

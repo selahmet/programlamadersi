@@ -1,0 +1,14 @@
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\bin\Debug\net8.0\alistirma-3.exe
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\bin\Debug\net8.0\alistirma-3.deps.json
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\bin\Debug\net8.0\alistirma-3.runtimeconfig.json
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\bin\Debug\net8.0\alistirma-3.dll
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\bin\Debug\net8.0\alistirma-3.pdb
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.AssemblyInfoInputs.cache
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.AssemblyInfo.cs
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.csproj.CoreCompileInputs.cache
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.dll
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\refint\alistirma-3.dll
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.pdb
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\alistirma-3.genruntimeconfig.cache
+C:\Users\ahmetsel\source\repos\alistirma-3\alistirma-3\obj\Debug\net8.0\ref\alistirma-3.dll

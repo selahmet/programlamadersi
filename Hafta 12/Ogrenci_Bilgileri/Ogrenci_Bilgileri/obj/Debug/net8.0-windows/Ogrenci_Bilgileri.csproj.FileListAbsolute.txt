@@ -1,0 +1,16 @@
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\bin\Debug\net8.0-windows\Ogrenci_Bilgileri.exe
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\bin\Debug\net8.0-windows\Ogrenci_Bilgileri.deps.json
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\bin\Debug\net8.0-windows\Ogrenci_Bilgileri.runtimeconfig.json
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\bin\Debug\net8.0-windows\Ogrenci_Bilgileri.dll
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\bin\Debug\net8.0-windows\Ogrenci_Bilgileri.pdb
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.Form1.resources
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.csproj.GenerateResource.cache
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.AssemblyInfo.cs
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.dll
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\refint\Ogrenci_Bilgileri.dll
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.pdb
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\Ogrenci_Bilgileri.genruntimeconfig.cache
+C:\Users\lokma\source\repos\Ogrenci_Bilgileri\Ogrenci_Bilgileri\obj\Debug\net8.0-windows\ref\Ogrenci_Bilgileri.dll

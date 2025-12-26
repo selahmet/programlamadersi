@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\diziApp3\diziApp3\bin\Debug\net8.0\diziApp3.exe
+C:\Users\lokma\source\repos\diziApp3\diziApp3\bin\Debug\net8.0\diziApp3.deps.json
+C:\Users\lokma\source\repos\diziApp3\diziApp3\bin\Debug\net8.0\diziApp3.runtimeconfig.json
+C:\Users\lokma\source\repos\diziApp3\diziApp3\bin\Debug\net8.0\diziApp3.dll
+C:\Users\lokma\source\repos\diziApp3\diziApp3\bin\Debug\net8.0\diziApp3.pdb
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.AssemblyInfo.cs
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.dll
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\refint\diziApp3.dll
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.pdb
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\diziApp3.genruntimeconfig.cache
+C:\Users\lokma\source\repos\diziApp3\diziApp3\obj\Debug\net8.0\ref\diziApp3.dll

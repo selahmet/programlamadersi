@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\ornek7\ornek7\bin\Debug\net8.0\ornek7.exe
+C:\Users\lokma\source\repos\ornek7\ornek7\bin\Debug\net8.0\ornek7.deps.json
+C:\Users\lokma\source\repos\ornek7\ornek7\bin\Debug\net8.0\ornek7.runtimeconfig.json
+C:\Users\lokma\source\repos\ornek7\ornek7\bin\Debug\net8.0\ornek7.dll
+C:\Users\lokma\source\repos\ornek7\ornek7\bin\Debug\net8.0\ornek7.pdb
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.AssemblyInfo.cs
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.dll
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\refint\ornek7.dll
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.pdb
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ornek7.genruntimeconfig.cache
+C:\Users\lokma\source\repos\ornek7\ornek7\obj\Debug\net8.0\ref\ornek7.dll

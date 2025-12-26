@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|C:\\Users\\lokma\\source\\repos\\Lokanta_App\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs",
+              "RelativeDocumentMoniker": "Lokanta_App\\Form1.cs",
+              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs [Design]",
+              "RelativeToolTip": "Lokanta_App\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T12:36:44.149Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Siparis.cs",
+              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "RelativeDocumentMoniker": "Lokanta_App\\Siparis.cs",
+              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "RelativeToolTip": "Lokanta_App\\Siparis.cs",
+              "ViewState": "AgIAAFkAAACAAAAAAAASwFgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:07:27.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Siparis.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "RelativeDocumentMoniker": "Lokanta_App\\Siparis.cs",
+              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs [Design]",
+              "RelativeToolTip": "Lokanta_App\\Siparis.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:34:55.748Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

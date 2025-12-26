@@ -1,0 +1,5 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama4\yzUygulama4\bin\Debug\yzUygulama4.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama4\yzUygulama4\bin\Debug\yzUygulama4.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama4\yzUygulama4\bin\Debug\yzUygulama4.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama4\yzUygulama4\obj\Debug\yzUygulama4.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yzUygulama4\yzUygulama4\obj\Debug\yzUygulama4.pdb

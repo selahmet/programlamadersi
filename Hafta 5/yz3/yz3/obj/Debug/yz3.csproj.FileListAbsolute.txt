@@ -1,0 +1,6 @@
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\bin\Debug\yz3.exe.config
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\bin\Debug\yz3.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\bin\Debug\yz3.pdb
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\obj\Debug\yz3.csprojResolveAssemblyReference.cache
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\obj\Debug\yz3.exe
+c:\users\bil_muh\documents\visual studio 2015\Projects\yz3\yz3\obj\Debug\yz3.pdb
