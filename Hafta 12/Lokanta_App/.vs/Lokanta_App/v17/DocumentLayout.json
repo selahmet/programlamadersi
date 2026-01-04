@@ -1,34 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\",
+  "WorkspaceRootPath": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\lokanta_app\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\lokanta_app\\lokanta_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|c:\\users\\lokma\\source\\repos\\lokanta_app\\lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\lokanta_app\\lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\lokanta_app\\lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\masalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\lokanta_app\\lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB92201B-BD47-4619-9F12-D9071295EB8F}|Lokanta_App\\Lokanta_App.csproj|solutionrelative:lokanta_app\\siparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,28 +38,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Siparis.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Siparis.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Siparis.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Siparis.cs",
               "RelativeToolTip": "Lokanta_App\\Siparis.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAIwCQAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T14:31:28.896Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Program.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Program.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Program.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Program.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Program.cs",
               "RelativeToolTip": "Lokanta_App\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -68,50 +68,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Masalar.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Masalar.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Masalar.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Masalar.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Masalar.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Masalar.cs",
               "RelativeToolTip": "Lokanta_App\\Masalar.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAYwDEAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAA1wDEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T13:35:17.253Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Siparis.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs",
+              "DocumentIndex": 6,
+              "Title": "Siparis.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Siparis.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Siparis.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Siparis.cs [Design]",
-              "RelativeToolTip": "Lokanta_App\\Siparis.cs [Design]",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Siparis.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Lokanta_App\\Siparis.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T13:34:55.748Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Masalar.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Masalar.cs",
+              "DocumentIndex": 5,
+              "Title": "Masalar.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Masalar.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Masalar.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Masalar.cs [Design]",
-              "RelativeToolTip": "Lokanta_App\\Masalar.cs [Design]",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Masalar.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Lokanta_App\\Masalar.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T13:14:12.43Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Form1.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Form1.cs",
               "RelativeToolTip": "Lokanta_App\\Form1.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAA1wAsAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T13:11:11.868Z",
               "EditorCaption": ""
@@ -119,14 +119,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs",
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Form1.cs",
               "RelativeDocumentMoniker": "Lokanta_App\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Lokanta_App\\Lokanta_App\\Form1.cs [Design]",
-              "RelativeToolTip": "Lokanta_App\\Form1.cs [Design]",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Lokanta_App\\Lokanta_App\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Lokanta_App\\Form1.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T13:10:58.666Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             }
           ]
         }

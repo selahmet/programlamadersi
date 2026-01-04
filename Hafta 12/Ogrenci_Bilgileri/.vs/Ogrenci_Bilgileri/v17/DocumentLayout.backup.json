@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\Ogrenci_Bilgileri\\",
+  "WorkspaceRootPath": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Ogrenci_Bilgileri\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|c:\\users\\lokma\\source\\repos\\ogrenci_bilgileri\\ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\ogrenci_bilgileri\\ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|solutionrelative:ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|c:\\users\\lokma\\source\\repos\\ogrenci_bilgileri\\ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 12-20251211t184035z-1-001\\hafta 12\\ogrenci_bilgileri\\ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1DC6F0E2-76A0-4C38-9B46-A782C701614B}|Ogrenci_Bilgileri\\Ogrenci_Bilgileri.csproj|solutionrelative:ogrenci_bilgileri\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs",
               "RelativeDocumentMoniker": "Ogrenci_Bilgileri\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs*",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs*",
               "RelativeToolTip": "Ogrenci_Bilgileri\\Form1.cs*",
-              "ViewState": "AgIAAB0AAABAaGZmZmYYwC4AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA5wBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T11:59:05.359Z",
               "EditorCaption": ""
@@ -36,14 +36,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs",
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs",
               "RelativeDocumentMoniker": "Ogrenci_Bilgileri\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs [Design]*",
-              "RelativeToolTip": "Ogrenci_Bilgileri\\Form1.cs [Design]*",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 12-20251211T184035Z-1-001\\Hafta 12\\Ogrenci_Bilgileri\\Ogrenci_Bilgileri\\Form1.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "Ogrenci_Bilgileri\\Form1.cs [Tasar\u0131m]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T11:32:34.357Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             }
           ]
         }

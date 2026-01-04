@@ -9,48 +9,47 @@ namespace Ogrenci_Bilgileri
 
         private void btnKaydet_Click(object sender, EventArgs e)
         {
-            lstListele.Items.Add(txtAdSoyad.Text);
-            lstListele.Items.Add(nudYas.Value);
-            lstListele.Items.Add(cbSinif.Text);
-            lstListele.Items.Add(dtpTarih.Value.ToShortDateString());
-
-            if (rdoErkek.Checked)
+            string dosyaYolu = @"E:\Yapay-Zeka-Ders\Programlama I\Hafta 12-20251211T184035Z-1-001\Hafta 12\Ogrenci_Bilgileri\Ogrenci_Bilgileri\ogrenciler.txt";
+            
+            using (StreamWriter writer = new StreamWriter(dosyaYolu, true))
             {
-                lstListele.Items.Add("Erkek");
+                writer.WriteLine(txtAdSoyad.Text);
+                writer.WriteLine(nudYas.Value);
+                writer.WriteLine(cbSinif.Text);
+                writer.WriteLine(dtpTarih.Value.ToShortDateString());
+
+                if (rdoErkek.Checked)
+                {
+                    writer.WriteLine("Erkek");
+                }
+                else if (rdoKadin.Checked)
+                {
+                    writer.WriteLine("Kadýn");
+                }
+                else
+                {
+                    writer.WriteLine("Belirtilmedi");
+                }
+
+                if (chkIngilizce.Checked)
+                {
+                    writer.WriteLine("Ýngilizce");
+                }
+                if (chkAlmanca.Checked)
+                {
+                    writer.WriteLine("Almanca");
+                }
+                if (chkFransizca.Checked)
+                {
+                    writer.WriteLine("Fransýzca");
+                }
+                if (chkIspanyolca.Checked)
+                {
+                    writer.WriteLine("Ýspanyolca");
+                }
+
+                writer.WriteLine("-------------------");
             }
-            else if (rdoKadin.Checked)
-            {
-                lstListele.Items.Add("Kadýn");
-            }
-            else
-            {
-                lstListele.Items.Add("Belirtilmedi");
-            }
-
-            if (chkIngilizce.Checked)
-            {
-                lstListele.Items.Add("Ýngilizce");
-            }
-            if (chkAlmanca.Checked)
-            {
-                lstListele.Items.Add("Almanca");
-            }
-            if (chkFransizca.Checked)
-            {
-                lstListele.Items.Add("Fransýzca");
-            }
-            if (chkIspanyolca.Checked)
-            {
-                lstListele.Items.Add("Ýspanyolca");
-            }
-
-            lstListele.Items.Add("-------------------");
-
-
-
-
-
-
         }
     }
 }
