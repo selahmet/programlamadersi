@@ -12,3 +12,18 @@ C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\refint\OOPApp4.dll
 C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.pdb
 C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.genruntimeconfig.cache
 C:\Users\lokma\source\repos\OOPApp4\OOPApp4\obj\Debug\net8.0\ref\OOPApp4.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.exe
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.deps.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.runtimeconfig.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\bin\Debug\net8.0\OOPApp4.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.GeneratedMSBuildEditorConfig.editorconfig
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.AssemblyInfoInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.AssemblyInfo.cs
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.csproj.CoreCompileInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.sourcelink.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\refint\OOPApp4.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\OOPApp4.genruntimeconfig.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\OOPApp4\OOPApp4\obj\Debug\net8.0\ref\OOPApp4.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("alistirma-9")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c490ae156e1a93ceccacf4b4c69065ec2c59e8e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("alistirma-9")]
 [assembly: System.Reflection.AssemblyTitleAttribute("alistirma-9")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

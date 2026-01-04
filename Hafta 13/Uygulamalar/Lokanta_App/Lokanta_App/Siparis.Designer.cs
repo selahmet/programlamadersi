@@ -49,18 +49,21 @@
             cbYemek.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
             cbYemek.FormattingEnabled = true;
             cbYemek.Items.AddRange(new object[] { "Et Döner", "Tavuk Döner", "Adana Kebap", "HD İskender", "Tavuk Dünyası", "Hamburger" });
-            cbYemek.Location = new Point(203, 78);
+            cbYemek.Location = new Point(162, 62);
+            cbYemek.Margin = new Padding(2, 2, 2, 2);
             cbYemek.Name = "cbYemek";
-            cbYemek.Size = new Size(182, 36);
+            cbYemek.Size = new Size(146, 31);
             cbYemek.TabIndex = 0;
+            cbYemek.SelectedIndexChanged += cbYemek_SelectedIndexChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            label1.Location = new Point(57, 81);
+            label1.Location = new Point(46, 65);
+            label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(141, 28);
+            label1.Size = new Size(117, 23);
             label1.TabIndex = 1;
             label1.Text = "Yemek Seçiniz";
             // 
@@ -68,35 +71,39 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            label2.Location = new Point(57, 136);
+            label2.Location = new Point(46, 109);
+            label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(55, 28);
+            label2.Size = new Size(46, 23);
             label2.TabIndex = 2;
             label2.Text = "Adet";
             // 
             // nudYemekAdet
             // 
             nudYemekAdet.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            nudYemekAdet.Location = new Point(205, 130);
+            nudYemekAdet.Location = new Point(164, 104);
+            nudYemekAdet.Margin = new Padding(2, 2, 2, 2);
             nudYemekAdet.Name = "nudYemekAdet";
-            nudYemekAdet.Size = new Size(180, 34);
+            nudYemekAdet.Size = new Size(144, 30);
             nudYemekAdet.TabIndex = 3;
             // 
             // nudIcecekAdet
             // 
             nudIcecekAdet.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            nudIcecekAdet.Location = new Point(207, 268);
+            nudIcecekAdet.Location = new Point(166, 214);
+            nudIcecekAdet.Margin = new Padding(2, 2, 2, 2);
             nudIcecekAdet.Name = "nudIcecekAdet";
-            nudIcecekAdet.Size = new Size(180, 34);
+            nudIcecekAdet.Size = new Size(144, 30);
             nudIcecekAdet.TabIndex = 7;
             // 
             // label3
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            label3.Location = new Point(59, 274);
+            label3.Location = new Point(47, 219);
+            label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(55, 28);
+            label3.Size = new Size(46, 23);
             label3.TabIndex = 6;
             label3.Text = "Adet";
             // 
@@ -104,9 +111,10 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
-            label4.Location = new Point(59, 219);
+            label4.Location = new Point(47, 175);
+            label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(137, 28);
+            label4.Size = new Size(115, 23);
             label4.TabIndex = 5;
             label4.Text = "İçecek Seçiniz";
             // 
@@ -115,17 +123,19 @@
             cbIcecek.Font = new Font("Segoe UI Semibold", 10F, FontStyle.Bold);
             cbIcecek.FormattingEnabled = true;
             cbIcecek.Items.AddRange(new object[] { "Kola", "Fanta", "Ayran", "Şalgam", "Meyse Suyu" });
-            cbIcecek.Location = new Point(205, 216);
+            cbIcecek.Location = new Point(164, 173);
+            cbIcecek.Margin = new Padding(2, 2, 2, 2);
             cbIcecek.Name = "cbIcecek";
-            cbIcecek.Size = new Size(182, 36);
+            cbIcecek.Size = new Size(146, 31);
             cbIcecek.TabIndex = 4;
             // 
             // button1
             // 
             button1.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            button1.Location = new Point(203, 346);
+            button1.Location = new Point(162, 277);
+            button1.Margin = new Padding(2, 2, 2, 2);
             button1.Name = "button1";
-            button1.Size = new Size(184, 66);
+            button1.Size = new Size(147, 53);
             button1.TabIndex = 9;
             button1.Text = "Hesapla ve Listeye Ekle";
             button1.UseVisualStyleBackColor = true;
@@ -135,19 +145,21 @@
             // 
             listBox1.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 162);
             listBox1.FormattingEnabled = true;
-            listBox1.ItemHeight = 28;
-            listBox1.Location = new Point(485, 81);
+            listBox1.ItemHeight = 23;
+            listBox1.Location = new Point(388, 65);
+            listBox1.Margin = new Padding(2, 2, 2, 2);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(241, 312);
+            listBox1.Size = new Size(194, 234);
             listBox1.TabIndex = 10;
             // 
             // label5
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            label5.Location = new Point(485, 438);
+            label5.Location = new Point(388, 350);
+            label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(96, 38);
+            label5.Size = new Size(83, 32);
             label5.TabIndex = 11;
             label5.Text = "label5";
             label5.Click += label5_Click;
@@ -155,9 +167,10 @@
             // button2
             // 
             button2.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            button2.Location = new Point(207, 438);
+            button2.Location = new Point(166, 350);
+            button2.Margin = new Padding(2, 2, 2, 2);
             button2.Name = "button2";
-            button2.Size = new Size(180, 34);
+            button2.Size = new Size(144, 27);
             button2.TabIndex = 12;
             button2.Text = "Sil";
             button2.UseVisualStyleBackColor = true;
@@ -165,9 +178,9 @@
             // 
             // Siparis
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(827, 513);
+            ClientSize = new Size(662, 410);
             Controls.Add(button2);
             Controls.Add(label5);
             Controls.Add(listBox1);
@@ -180,6 +193,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(cbYemek);
+            Margin = new Padding(2, 2, 2, 2);
             Name = "Siparis";
             Text = "Siparis";
             ((System.ComponentModel.ISupportInitialize)nudYemekAdet).EndInit();

@@ -16,3 +16,22 @@ C:\Users\lokma\source\repos\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp
 C:\Users\lokma\source\repos\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.genruntimeconfig.cache
 C:\Users\lokma\source\repos\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\ref\FormApp_1.dll
 C:\Users\lokma\source\repos\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.DonguForm.resources
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\bin\Debug\net8.0-windows\FormApp_1.exe
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\bin\Debug\net8.0-windows\FormApp_1.deps.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\bin\Debug\net8.0-windows\FormApp_1.runtimeconfig.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\bin\Debug\net8.0-windows\FormApp_1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\bin\Debug\net8.0-windows\FormApp_1.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.DonguForm.resources
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.Form1.resources
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.Login.resources
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.csproj.GenerateResource.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.AssemblyInfoInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.AssemblyInfo.cs
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.csproj.CoreCompileInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.sourcelink.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\refint\FormApp_1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\FormApp_1.genruntimeconfig.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 11\FormApp_1\FormApp_1\obj\Debug\net8.0-windows\ref\FormApp_1.dll

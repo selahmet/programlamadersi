@@ -1,0 +1,17 @@
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\bin\Debug\net8.0-windows\alıştırma14.exe
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\bin\Debug\net8.0-windows\alıştırma14.deps.json
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\bin\Debug\net8.0-windows\alıştırma14.runtimeconfig.json
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\bin\Debug\net8.0-windows\alıştırma14.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\bin\Debug\net8.0-windows\alıştırma14.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.Form1.resources
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.csproj.GenerateResource.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.GeneratedMSBuildEditorConfig.editorconfig
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.AssemblyInfoInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.AssemblyInfo.cs
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.csproj.CoreCompileInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.sourcelink.json
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\refint\alıştırma14.dll
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\alıştırma14.genruntimeconfig.cache
+E:\Yapay-Zeka-Ders\Programlama I\Alıştırmalar\alıştırma14\obj\Debug\net8.0-windows\ref\alıştırma14.dll

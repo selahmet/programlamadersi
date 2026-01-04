@@ -100,7 +100,7 @@ namespace Lokanta_App
                         toplamFiyat = toplamFiyat - (etdoner * sayi);
                         label5.Text = "Ödenecek Tutar " + toplamFiyat.ToString();
                     }
-                    if (urun=="Kola")
+                    if (urun == "Kola")
                     {
                         toplamFiyat = toplamFiyat - (kola * sayi);
                         label5.Text = "Ödenecek Tutar " + toplamFiyat.ToString();
@@ -109,6 +109,11 @@ namespace Lokanta_App
             }
 
             listBox1.Items.Remove(listBox1.SelectedItem);
+        }
+
+        private void cbYemek_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

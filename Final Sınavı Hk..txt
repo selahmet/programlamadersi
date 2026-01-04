@@ -1,0 +1,8 @@
+Final Sınavınız;
+1. Bilgisayarlarda kurulu Visual Studio geliştirme ortamında c# ile bir form uygulaması yapmanız istenecek.
+2. Bu uygulamanın nasıl yapılacağı ile ilgili detaylar sınav kağıdında olacaktır. 
+3. Metodlar dahil sorumlusunuz. Form uygulaması şeklinde çalışın, konsol uygulaması yok, Nesne Tabanlı Programlama sormayacağım.
+4. Değerlendirme uygulama üzerinden yapılacak olup cevaplar kağıda yazılmayacaktır. 
+5. Yaptığınız uygulamayı sınav süresi sonunda kurumsal öğrenci e-postanız ile drive üzerinden paylaşmanız gerekecek,
+   bunun için mutlaka bu kısmın nasıl yapılacağını öğrenip gelin sınava.Necati Fehmi size yardımcı olabilir veya bana da gelebilirsiniz.
+

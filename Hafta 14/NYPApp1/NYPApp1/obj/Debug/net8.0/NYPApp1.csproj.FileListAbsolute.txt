@@ -12,3 +12,18 @@ C:\Users\lokma\source\repos\NYPApp1\NYPApp1\obj\Debug\net8.0\refint\NYPApp1.dll
 C:\Users\lokma\source\repos\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.pdb
 C:\Users\lokma\source\repos\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.genruntimeconfig.cache
 C:\Users\lokma\source\repos\NYPApp1\NYPApp1\obj\Debug\net8.0\ref\NYPApp1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\bin\Debug\net8.0\NYPApp1.exe
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\bin\Debug\net8.0\NYPApp1.deps.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\bin\Debug\net8.0\NYPApp1.runtimeconfig.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\bin\Debug\net8.0\NYPApp1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\bin\Debug\net8.0\NYPApp1.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.AssemblyInfoInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.AssemblyInfo.cs
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.csproj.CoreCompileInputs.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.sourcelink.json
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\refint\NYPApp1.dll
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.pdb
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\NYPApp1.genruntimeconfig.cache
+E:\Yapay-Zeka-Ders\Programlama I\Hafta 14\NYPApp1\NYPApp1\obj\Debug\net8.0\ref\NYPApp1.dll

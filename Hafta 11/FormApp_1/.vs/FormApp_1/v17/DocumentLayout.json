@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\FormApp_1\\",
+  "WorkspaceRootPath": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|c:\\users\\lokma\\source\\repos\\formapp_1\\formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 11\\formapp_1\\formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|solutionrelative:formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|c:\\users\\lokma\\source\\repos\\formapp_1\\formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7E1E8CDA-95C6-485F-B307-A5FAF1885E56}|FormApp_1\\FormApp_1.csproj|solutionrelative:formapp_1\\donguform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "DonguForm.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\FormApp_1\\FormApp_1\\DonguForm.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\FormApp_1\\DonguForm.cs",
               "RelativeDocumentMoniker": "FormApp_1\\DonguForm.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\FormApp_1\\FormApp_1\\DonguForm.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\FormApp_1\\DonguForm.cs",
               "RelativeToolTip": "FormApp_1\\DonguForm.cs",
-              "ViewState": "AgIAABEAAABgMjMzMzMkwBwAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwB8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-28T11:59:32.368Z",
               "EditorCaption": ""
@@ -36,14 +36,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DonguForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\FormApp_1\\FormApp_1\\DonguForm.cs",
+              "Title": "DonguForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\FormApp_1\\DonguForm.cs",
               "RelativeDocumentMoniker": "FormApp_1\\DonguForm.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\FormApp_1\\FormApp_1\\DonguForm.cs [Design]",
-              "RelativeToolTip": "FormApp_1\\DonguForm.cs [Design]",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 11\\FormApp_1\\FormApp_1\\DonguForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "FormApp_1\\DonguForm.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-28T11:55:50.944Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             }
           ]
         }

@@ -1,0 +1,14 @@
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\bin\Debug\net8.0\OOPPolymorphism.exe
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\bin\Debug\net8.0\OOPPolymorphism.deps.json
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\bin\Debug\net8.0\OOPPolymorphism.runtimeconfig.json
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\bin\Debug\net8.0\OOPPolymorphism.dll
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\bin\Debug\net8.0\OOPPolymorphism.pdb
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.AssemblyInfoInputs.cache
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.AssemblyInfo.cs
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.csproj.CoreCompileInputs.cache
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.dll
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\refint\OOPPolymorphism.dll
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.pdb
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\OOPPolymorphism.genruntimeconfig.cache
+C:\Users\lokma\source\repos\OOPPolymorphism\OOPPolymorphism\obj\Debug\net8.0\ref\OOPPolymorphism.dll

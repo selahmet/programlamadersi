@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\lokma\\source\\repos\\MetodApp1\\",
+  "WorkspaceRootPath": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|c:\\users\\lokma\\source\\repos\\metodapp1\\metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|solutionrelative:metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|solutionrelative:metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|c:\\users\\lokma\\source\\repos\\metodapp1\\metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|solutionrelative:metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|e:\\yapay-zeka-ders\\programlama i\\hafta 13\\uygulamalar\\metodapp1\\metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3676A32D-28EE-439B-AA1E-DBAA632D526B}|MetodApp1\\MetodApp1.csproj|solutionrelative:metodapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\MetodApp1\\MetodApp1\\Form1.cs",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\MetodApp1\\Form1.cs",
               "RelativeDocumentMoniker": "MetodApp1\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\MetodApp1\\MetodApp1\\Form1.cs",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\MetodApp1\\Form1.cs",
               "RelativeToolTip": "MetodApp1\\Form1.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAuwDcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-12T12:41:44.411Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\lokma\\source\\repos\\MetodApp1\\MetodApp1\\Form1.cs",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\MetodApp1\\Form1.cs",
               "RelativeDocumentMoniker": "MetodApp1\\Form1.cs",
-              "ToolTip": "C:\\Users\\lokma\\source\\repos\\MetodApp1\\MetodApp1\\Form1.cs [Design]",
-              "RelativeToolTip": "MetodApp1\\Form1.cs [Design]",
+              "ToolTip": "E:\\Yapay-Zeka-Ders\\Programlama I\\Hafta 13\\Uygulamalar\\MetodApp1\\MetodApp1\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "MetodApp1\\Form1.cs [Tasar\u0131m]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-12T12:37:48.875Z",
-              "EditorCaption": " [Design]"
+              "EditorCaption": " [Tasar\u0131m]"
             }
           ]
         }
